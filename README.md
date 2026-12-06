@@ -1,26 +1,56 @@
-# griot-showcase
-About : AI-powered portfolio platform for African developers. Topics : nextjs typescript supabase ai portfolio africa
+<div align="center">
+
 # Griot
 
-> An AI-powered portfolio platform that helps African developers present their work and get discovered.
+**AI-powered portfolio platform for African developers.**
+Turns GitHub repositories, app links and profile data into a shareable professional page.
 
-**Status:** 🟡 In development · Live demo: [LIEN_APRÈS_DÉPLOIEMENT]
+**Status:** 🟡 In development
 
-## Screenshots
+</div>
 
-<img src="assets/1.png" width="400"> <img src="assets/2.png" width="400">
+## The problem
+
+Many developers have real work scattered across GitHub, app stores and personal links, with no story that ties it together. Recruiters skim; scattered proof gets missed.
+
+## The solution
+
+Griot gathers that proof in one place and uses AI to help write sharper bios, project descriptions and public pages. The AI supports the narrative; the user's real work stays the source of truth.
 
 ## Features
 
+- GitHub profile aggregation
+- AI bio generation with Claude
+- Project description assistant
+- Public profile pages optimized for quick recruiter scanning
+- Shareable links
 - OAuth sign-in
-- [FONCTIONNALITÉS IA : génération de portfolio, etc. À COMPLÉTER]
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U[Developer] -->|OAuth| A[Next.js app]
+    A --> G[GitHub API<br/>repos & activity]
+    A --> C[Claude API<br/>bio & project copy]
+    A <--> S[(Supabase<br/>profiles · projects · RLS)]
+    A --> P[Public page<br/>shareable link]
+```
 
 ## Tech stack
 
-[STACK EXACTE]
+Next.js 14 · TypeScript · Supabase · Claude API
 
 ## My role
 
-Product concept, branding, database design and full-stack development.
+Product concept, branding, AI workflow design, database design and full-stack development.
 
-> Source code is private. Contact me for a technical walkthrough: nourdevtd@gmail.com
+## Next steps
+
+- Import apps from the App Store and Google Play
+- Templates by career goal
+- Profile analytics
+
+---
+
+> Source code is private. Contact me for a technical walkthrough: **nourdevtd@gmail.com** · [Portfolio](https://nourdevtd.chariinfo.com/)
